@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varshini N | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f3f4f6;
+    color:#2b2b2b;
+}
+
+/* NAVBAR */
+nav{
+    background:#2f3e46;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+
+nav ul li a{
+    color:#ffffff;
+    text-decoration:none;
+    font-size:15px;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#e9c46a;
+}
+
+/* MAIN CONTAINER */
+.container{
+    max-width:900px;
+    margin:30px auto;
+    background:#ffffff;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* HEADER (HOME) */
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:30px;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.profile img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #e9c46a;
+}
+
+.profile-info h1{
+    font-size:26px;
+    font-weight:600;
+}
+
+.profile-info p{
+    font-size:14px;
+    margin:4px 0;
+}
+
+/* LOGO */
+.logo img{
+    width:110px;
+}
+
+/* SECTION TITLE */
+.section-title{
+    background:#f1f1f1;
+    padding:10px 14px;
+    font-weight:600;
+    margin:30px 0 15px;
+    font-size:16px;
+    border-left:5px solid #3a5a40;
+}
+
+/* TEXT */
+p{
+    font-size:14px;
+    line-height:1.8;
+}
+
+/* EDUCATION */
+.edu{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:18px;
+}
+
+.edu h4{
+    font-size:14px;
+    font-weight:600;
+}
+
+.edu span{
+    font-size:13px;
+    color:#555;
+}
+
+/* LIST */
+ul{
+    padding-left:20px;
+}
+
+li{
+    font-size:14px;
+    margin-bottom:6px;
+}
+
+/* LINKS */
+a{
+    color:#3a5a40;
+    text-decoration:none;
+    font-weight:500;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    .header{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    .profile{
+        flex-direction:column;
+    }
+
+    .edu{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#academic">Academic</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <!-- HOME -->
+    <section id="home">
+        <div class="header">
+            <div class="profile">
+                <img src="Varshu.jpg" alt="Varshini N">
+                <div class="profile-info">
+                    <h1>Varshini N</h1>
+                    <p><b>Mobile:</b> 9345115464</p>
+                    <p><b>Email:</b> varshinin.it24@bitsathy.ac.in</p>
+                    <p><b>Location:</b> Mettur Dam, Tamil Nadu</p>
+                </div>
+            </div>
+
+            <div class="logo">
+                <img src="image.png" alt="Bannari Amman Institute of Technology">
+            </div>
+        </div>
+
+        <div class="section-title">Career Objective</div>
+        <p>
+            Motivated Information Technology student pursuing B.Tech at Bannari Amman Institute of Technology.
+            Passionate about software development, web technologies, and UI/UX design with a strong interest
+            in building user-focused solutions.
+        </p>
+    </section>
+
+    <!-- ACADEMIC -->
+    <section id="academic">
+        <div class="section-title">Academic Qualifications</div>
+
+        <div class="edu">
+            <div>
+                <h4>Bannari Amman Institute of Technology</h4>
+                <p>B.Tech – Information Technology | CGPA: 7.33</p>
+            </div>
+            <span>2024 – 2028</span>
+        </div>
+
+        <div class="edu">
+            <div>
+                <h4>St Mary's Matric Higher Secondary School</h4>
+                <p>Higher Secondary Education | 71.6%</p>
+            </div>
+            <span>2023 – 2024</span>
+        </div>
+
+        <div class="edu">
+            <div>
+                <h4>St Mary's Matric Higher Secondary School</h4>
+                <p>Secondary Education | 81%</p>
+            </div>
+            <span>2021 – 2022</span>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="section-title">Technical Skills</div>
+        <ul>
+            <li>C (Intermediate)</li>
+            <li>Python (Basic)</li>
+            <li>HTML & CSS (Basic)</li>
+            <li>C++ (Basic)</li>
+            <li>UI/UX Design</li>
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="section-title">Contact</div>
+        <p>📍 71/24B 6A Rajaganpathi Nagar, Mettur Dam</p>
+        <p>
+            🔗
+            <a href="#">LinkedIn</a> |
+            <a href="#">GitHub</a> |
+            <a href="#">LeetCode</a> |
+            <a href="#">HackerRank</a>
+        </p>
+    </section>
+
+</div>
+
+</body>
+</html>
